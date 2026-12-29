@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Montage vidéo : du dépôt à la version finale</title>
+<meta name="description" content="Comment déposer vos fichiers, corriger votre montage dans CapCut et Canva, puis télécharger la vidéo.">
+<style>
+  :root { --bleu:#0053A0; --ligne:#c9d1d8; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:#f3f6f9; color:#111; font:17px/1.55 Montserrat, Arial, sans-serif; }
+  .large { max-width:760px; margin:0 auto; padding:0 20px; }
+  header { background:var(--bleu); color:#fff; padding:52px 0 44px; }
+  h1 { margin:0 0 10px; font-size:clamp(28px, 6vw, 42px); line-height:1.12; }
+  header p { margin:0; font-size:19px; max-width:34em; }
+  main.large { padding-top:32px; padding-bottom:60px; }
+  h2 { font-size:21px; margin:0 0 8px; }
+  p { margin:0 0 10px; }
+  ul { margin:0; padding-left:22px; }
+  .etapes { list-style:none; counter-reset:e; margin:0 0 30px; padding:0; }
+  .etapes > li { counter-increment:e; position:relative; padding:0 0 28px 58px; }
+  .etapes > li::before { content:counter(e); position:absolute; left:0; top:-3px; width:38px; height:38px; border-radius:50%; background:var(--bleu); color:#fff; font-weight:700; display:grid; place-items:center; }
+  .etapes > li:not(:last-child)::after { content:""; position:absolute; left:18px; top:42px; bottom:8px; width:2px; background:var(--ligne); }
+  aside { background:#fff; border:1px solid var(--ligne); border-radius:10px; padding:20px; }
+  .menu { background:#003f7a; }
+  .menu > div { max-width:760px; margin:0 auto; padding:0 20px; display:flex; flex-wrap:wrap; gap:0 6px; }
+  .menu a { color:#fff; text-decoration:none; font-size:16px; padding:13px 10px 10px; border-bottom:3px solid transparent; }
+  .menu a:first-child { margin-left:-10px; }
+  .menu a:hover { border-color:#7db5e6; }
+  .actions { display:flex; flex-wrap:wrap; gap:10px; margin-top:22px; }
+  .actions a { padding:12px 18px; border-radius:8px; background:#fff; color:var(--bleu); font-weight:700; text-decoration:none; }
+  .actions a + a { background:none; color:#fff; box-shadow:inset 0 0 0 2px #fff; }
+  :focus-visible { outline:3px solid #7db5e6; outline-offset:2px; }
+</style>
+</head>
+<body>
+<!--MENU--><nav class="menu" aria-label="Menu principal"><div><a href="#etapes">Les étapes</a><a href="#preparer">À préparer</a></div></nav><!--/MENU-->
+<header><div class="large">
+  <h1>Votre montage vidéo, du dépôt à la version finale</h1>
+  <p>Vous déposez vos fichiers, nous préparons le montage, vous faites vos corrections et vous téléchargez la vidéo.</p>
+<!--ACTIONS--></div></header>
+<!--FIL-->
+<main class="large">
+  <ol class="etapes" id="etapes">
+    <li><h2>Déposez vos fichiers</h2><p>Ouvrez la page de dépôt avec le lien reçu dans votre invitation. Ajoutez vos vidéos et vos photos, puis expliquez le message à faire passer.</p></li>
+    <li><h2>Le montage commence</h2><p>Gardez votre lien de suivi. Vous recevrez une notification dès que le tout sera prêt.</p></li>
+    <li><h2>Corrigez les visuels dans Canva</h2><p>Ouvrez le lien Canva de votre page de suivi et corrigez les textes ou les images. Si un visuel change, téléchargez-le et remplacez-le dans CapCut.</p></li>
+    <li><h2>Corrigez la vidéo dans CapCut</h2><p>Ouvrez le lien CapCut et ajustez les coupes, les textes et les sous-titres.</p></li>
+    <li><h2>Exportez et téléchargez</h2><p>Dans CapCut, cliquez sur Exporter : MP4, 1080p, 30 images par seconde. Téléchargez la vidéo, puis envoyez-la-vous par AirDrop, OneDrive ou courriel si elle est légère.</p></li>
+  </ol>
+  <aside id="preparer">
+    <h2>À préparer avant le dépôt</h2>
+    <ul>
+      <li>Une seule idée par vidéo.</li>
+      <li>Les noms et titres exacts des personnes.</li>
+      <li>Les dates, les lieux et les partenaires à nommer.</li>
+      <li>L'accord des personnes reconnaissables, et l'autorisation écrite d'un parent ou tuteur pour les mineurs.</li>
+      <li>Un compte Canva et un compte CapCut pour faire vos corrections.</li>
+    </ul>
+  </aside>
+</main>
+</body>
+</html>
